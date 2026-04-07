@@ -1,0 +1,22 @@
+   <script>
+        function preencherFormulario(id, nome, preco, qtd) {
+            document.getElementById('edit-id').value = id;
+            document.getElementById('edit-nome').value = nome;
+            document.getElementById('edit-preco').value = preco;
+            document.getElementById('edit-quantidade').value = qtd;
+            
+            // Focar no campo nome para facilitar a edição
+            document.getElementById('edit-nome').focus();
+            
+            // Rolar até o formulário
+            window.scrollTo(0, document.body.scrollHeight);
+        
+        
+        }
+
+
+       
+
+
+    </script>
+
